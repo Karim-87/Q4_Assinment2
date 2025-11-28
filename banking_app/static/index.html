@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking App</title>
+    <style>
+        body { font-family: sans-serif; }
+        .container { max-width: 500px; margin: 0 auto; padding: 20px; }
+        .hidden { display: none; }
+        #login-form, #account-view, #transfer-form, #create-account-form, #users-list { border: 1px solid #ccc; padding: 20px; margin-bottom: 20px; }
+        input { width: 100%; padding: 8px; margin-bottom: 10px; box-sizing: border-box; }
+        button { padding: 10px 15px; background-color: #007bff; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+        .user-item { cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+        .user-item:hover { background-color: #f0f0f0; }
+        .remove-btn { background-color: #dc3545; }
+        .remove-btn:hover { background-color: #c82333; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Banking App</h1>
+        <h2>password is 12345</h2>
+        <div id="users-list">
+            <h2>Users</h2>
+            <ul id="users-ul"></ul>
+        </div>
+
+        <div id="login-form">
+            <h2>Login</h2>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button id="login-btn">Login</button>
+            <p id="login-error" style="color: red;"></p>
+        </div>
+
+        <div id="create-account-form">
+            <h2>Create New Account</h2>
+            <input type="text" id="new-username" placeholder="Username">
+            <input type="password" id="new-password" placeholder="Password">
+            <button id="create-account-btn">Create Account</button>
+            <p id="create-account-message" style="color: green;"></p>
+        </div>
+
+        <div id="account-view" class="hidden">
+            <h2>Welcome, <span id="welcome-username"></span>!</h2>
+            <p>Your balance is: $<span id="balance"></span></p>
+            <button id="logout-btn">Logout</button>
+        </div>
+
+        <div id="transfer-form" class="hidden">
+            <h2>Transfer Money</h2>
+            <input type="text" id="to-account" placeholder="Recipient's Username">
+            <input type="number" id="amount" placeholder="Amount">
+            <button id="transfer-btn">Transfer</button>
+            <p id="transfer-message" style="color: green;"></p>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

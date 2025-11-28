@@ -1,0 +1,62 @@
+class at GIAIC on 16 Nov 2025 
+Sir Ali Jawwad   2:15 PM 11/16/2025
+
+Book for Q4 where from we'll study
+Link
+https://ai-native.panaversity.org/  :::>>>> Book
+	
+Sunday Github Link
+http://github.com/jawwad-ali/Sunday-Afternoon-Q4
+
+
+After installation of Gemini 
+whrite gemini
+then write "/"  /auth    to authenticate the command
+Authentication >>>>> API Key
+
+how to provide memory or context to our gemini >>>>>> GEMINI.md  
+Destination for Gemini.md mtlb GEMINI.md kahan kahan bana sakty hai 
+1. Root/Home directory 
+    1.1  Drive C:\Users\Karim       >>>> ek forlder banega    .gemini  es folder k ander GEMINI.md file banana hai  ye Root ya Home Directory hota hai
+        (it impacts every project that user gemini-cli. It is mainly used to define the rules that should be applied on every project)
+2. Project level directory (ye sirf us particular project of effect kary gi)
+   
+3. Project ke bhi ander kisi bhi forlder me. ( ye sirf us project e ander usi folder k feature ko impact kare gi)
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<< Start Project With Gemini Cli >>>>>>>>>>>>>>>>>>>>>>>>>>
+
+Using Fast Api
+/memory >>>> refresh
+
+give prompt to gemini cli. for project 
+
+1. Initialize a project with UV project Manager.  (for next line cntr + enter)
+2. Make a virtual environment using UV.
+3. Also activate virtual environment. 
+
+
+4. in main.py initiallize fast api server
+5. creat a simple FASTAPI get endpoint. (fetch api)
+
+##FASTAPI
+0.Initiallize a project with UV
+1.Create a virtual env(optional) 
+2. M
+
+##Prompt Work
+2. Make an instance and endpoint
+
+1.Start the Server: uv run uvicorn main:app -- reload
+
+main = your python file name (main.py)
+app = the Fast APi instance variable name
+--reload= the server that actually runs and serve your FastAPI app to user
+
+
+
+for using link in browser http//localhost:8000
+
+
+						
